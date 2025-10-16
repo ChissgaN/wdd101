@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Common Problems - Honda Repsol CB190R</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="images/logo-cb190r.png">
+  <link rel="apple-touch-icon" href="images/logo-cb190r.png">
+  <link rel="stylesheet" href="styles/problems.css" />
+  <script src="scripts/problems.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="images/logo-cb190r.png" alt="Honda Logo" class="logo" />
+      <span class="site-title">Honda Repsol CB190R</span>
+    </div>
+
+    <button class="menu-toggle">☰</button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="problems.html" class="active">Common Problems</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <div class="filter-container">
+      <label for="typeFilter">Filter by type:</label>
+      <select id="typeFilter">
+        <option value="all">All</option>
+        <option value="engine">Engine</option>
+        <option value="service">Service</option>
+        <option value="electrical">Electrical</option>
+        <option value="brakes">Brakes</option>
+      </select>
+    </div>
+
+    <section class="problems-section">
+      <h1>Common Problems & Solutions</h1>
+      <div class="problems-grid" id="problemsGrid"></div>
+    </section>
+
+    <section class="problem-form-section">
+      <h2>Report Your Own Issue</h2>
+      <form id="problemForm">
+        <select id="problemType" required>
+          <option value="" disabled selected>Select a type</option>
+          <option value="engine">Engine</option>
+          <option value="service">Service</option>
+          <option value="electrical">Electrical</option>
+          <option value="brakes">Brakes</option>
+        </select>
+
+        <textarea id="problemText" rows="4" placeholder="Describe the problem..." required></textarea>
+        <textarea id="solutionText" rows="4" placeholder="Suggest a possible solution (optional)"></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p class="footer-content">©2025 👨‍💻 Jairo Noodli Castro Castillo 👨‍💻 Guatemala</p>
+    <p class="last-modified">Last Modification: <span id="lastModified"></span></p>
+  </footer>
+</body>
+</html>

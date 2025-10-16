@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Honda Repsol CB190R</title>
+    <meta name="description"
+        content="Learn about your Honda Repsol CB190R - Moto Site by Jairo Noodli Castro Castillo" />
+    <meta name="author" content="Jairo Noodli Castro Castillo" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/logo-cb190r.png">
+    <link rel="apple-touch-icon" href="images/logo-cb190r.png">
+    <link rel="stylesheet" href="styles/moto-site.css" />
+    <script src="scripts/moto-site.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img src="images/logo-cb190r.png" alt="Moto Site Logo" class="logo">
+            <span class="site-title">Honda CB190R Repsol</span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="problems.html">Common Problems</a></li>
+            </ul>
+        </nav>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="text">
+                    <h1>Learn About Your Honda Repsol CB190R</h1>
+                    <p>Discover the power, performance, and passion behind Honda's most stylish street machine.</p>
+                </div>
+
+                <div class="image-container">
+                    <img src="images/logo-cb190r.png" alt="Honda Repsol CB190R" class="moto-image">
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <h2>About the Honda Repsol CB190R</h2>
+            <div class="cards-container">
+                <div class="info-card">
+                    <h3>Born from Racing DNA</h3>
+                    <p>
+                        The CB190R Repsol edition takes its inspiration from Honda’s MotoGP legacy, combining sporty
+                        design with street comfort.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Performance and Control</h3>
+                    <p>
+                        Equipped with a 184cc engine, fuel injection, and advanced suspension, this motorcycle delivers
+                        smooth performance and
+                        sharp control — perfect for riders seeking both thrill and reliability.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Fun Facts</h3>
+                    <p>
+                        The Repsol paint scheme pays homage to Honda’s racing team. Its color palette — orange, red, and
+                        white — is instantly
+                        recognizable on MotoGP tracks around the world.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="travel-section">
+            <h2>My Motorcycle Adventures</h2>
+            <div class="carousel">
+                <button class="btn-nav btn-prev">&#10094;</button>
+                <div class="carousel-track" id="carousel-track"></div>
+                <button class="btn-nav btn-next">&#10095;</button>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p class="footer-content">©2025 👨‍💻 Jairo Noodli Castro Castillo 👨‍💻 Guatemala</p>
+        <p class="last-modified">Last Modification: <span id="lastModified"></span></p>
+    </footer>
+
+    <script>
+        document.getElementById("lastModified").textContent = document.lastModified;
+    </script>
+</body>
+
+</html>
